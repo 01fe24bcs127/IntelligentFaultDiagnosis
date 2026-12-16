@@ -1,0 +1,40 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-11-13-17-56-10
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1389719041.978606	F0YP0M95EHo1xK3dk	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	text/html	-	0.075535	F	F	15961	15961	0	0	F	-	-	-	-	-	-	-
+1389719042.130146	Fw7tpE3FnJtmcpDEDe	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000091	F	F	2957	2957	0	0	F	-	-	-	-	-	-	-
+1389719042.159458	F0NDpr3sCt64GlLVak	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000000	F	F	334	334	0	0	F	-	-	-	-	-	-	-
+1389719042.159286	FVjz2A3p6wrZFjCH83	CnHn054cXzcRZxQwF4	10.0.2.15	55083	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000300	F	F	5600	5600	0	0	F	-	-	-	-	-	-	-
+1389719042.205760	FEP51lcOEQGtkC0Uc	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000522	F	F	8894	8894	0	0	F	-	-	-	-	-	-	-
+1389719042.157536	FZ9W0z4TU8srxXXqme	CAPjwZ2fbmwI15iSm9	10.0.2.15	55085	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.076066	F	F	24765	24765	0	0	F	-	-	-	-	-	-	-
+1389719042.160493	FntlFj2nQjlsluexye	CVD9dN1v1Of16S3Fe9	10.0.2.15	55082	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.075088	F	F	15669	15669	0	0	F	-	-	-	-	-	-	-
+1389719042.159375	F8gmk98BFUBPLwOyd	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.076214	F	F	23812	31052	7240	0	F	-	-	-	-	-	-	-
+1389719042.241182	Fz8on52UWuo79x5nu9	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000120	F	F	3325	3325	0	0	F	-	-	-	-	-	-	-
+1389719042.241924	FIf9JM1veBnDoeNVma	CnHn054cXzcRZxQwF4	10.0.2.15	55083	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000168	F	F	10384	10384	0	0	F	-	-	-	-	-	-	-
+1389719042.282297	FB4b4d445vzRTM7DR9	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000091	F	F	3833	3833	0	0	F	-	-	-	-	-	-	-
+1389719042.312247	FudXkQ3xLXrdf6mISa	CVD9dN1v1Of16S3Fe9	10.0.2.15	55082	192.150.187.43	80	HTTP	0	(empty)	image/x-icon	-	0.000033	F	F	1150	1150	0	0	F	-	-	-	-	-	-	-
+1389719042.312989	FMVWloPhZWKC4Gkhc	CAPjwZ2fbmwI15iSm9	10.0.2.15	55085	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000061	F	F	3257	3257	0	0	F	-	-	-	-	-	-	-
+1389719042.313159	FKBtYD27e4Lu3IkN54	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000062	F	F	5104	5104	0	0	F	-	-	-	-	-	-	-
+1389719042.391903	Fwwiil4Pxw5gFsrJ01	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000328	F	F	5735	5735	0	0	F	-	-	-	-	-	-	-
+1389719042.393517	FDtADI1IA4NTyR2z6f	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000105	F	F	5686	5686	0	0	F	-	-	-	-	-	-	-
+1389719042.393650	FGoAkr3bAIz0DQu5Fg	CnHn054cXzcRZxQwF4	10.0.2.15	55083	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000000	F	F	689	689	0	0	F	-	-	-	-	-	-	-
+1389719042.393657	FrQG2J2UzDL2wboKbl	CVD9dN1v1Of16S3Fe9	10.0.2.15	55082	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000034	F	F	2590	2590	0	0	F	-	-	-	-	-	-	-
+1389719042.396192	F1v1HD3ovIPPhRbvE6	CAPjwZ2fbmwI15iSm9	10.0.2.15	55085	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000065	F	F	4021	4021	0	0	F	-	-	-	-	-	-	-
+1389719042.467440	FhzesM1FF0GQnE1q8	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000335	F	F	10673	10673	0	0	F	-	-	-	-	-	-	-
+1389719042.393941	FUnxgCpwNF2JKHmc2	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.081324	F	F	46415	46415	0	0	F	-	-	-	-	-	-	-
+1389719042.574312	FyZfvp3kh2205Zruo6	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000000	F	F	517	517	0	0	F	-	-	-	-	-	-	-
+1389719042.574330	FUAQEd2UzgpM34oMX1	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	image/gif	-	0.000000	F	F	172	172	0	0	F	-	-	-	-	-	-	-
+1389719042.468202	FVRYdGCh8mRzG5D7k	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	image/jpeg	-	0.494338	F	F	186859	186859	0	0	F	-	-	-	-	-	-	-
+1389719044.983191	FoaVMC1h0J6AsrvLnc	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	text/html	-	0.001596	F	F	26270	26270	0	0	F	-	-	-	-	-	-	-
+1389719045.118249	FRv5Y63MYaLarpmUv	C5FyYx3jiZv5ygoMOa	10.0.2.15	55080	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000566	F	F	10869	10869	0	0	F	-	-	-	-	-	-	-
+1389719045.118945	Fh5AHC27P6zcb6bNv7	CZGTIh2tmJVlW0CQ8i	10.0.2.15	55079	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.000108	F	F	3180	3180	0	0	F	-	-	-	-	-	-	-
+1389719045.194355	FbAaka4FehlbbOLIya	C1eB1M36p6PvTktzDh	10.0.2.15	55081	192.150.187.43	80	HTTP	0	(empty)	image/png	-	0.000000	F	F	716	716	0	0	F	-	-	-	-	-	-	-
+1389719050.590801	FJFG6u36ZjTspiRwRc	CqGpyz3Yk0NJ3GaxFb	10.0.2.15	55120	192.150.187.43	80	HTTP	0	(empty)	application/pgp-signature	-	0.000000	F	F	836	836	0	0	F	-	-	-	-	-	-	-
+1389719050.754263	F2oczwZ4DqitVgap4	CqGpyz3Yk0NJ3GaxFb	10.0.2.15	55120	192.150.187.43	80	HTTP	0	(empty)	image/x-icon	-	0.000115	F	F	1150	1150	0	0	F	-	-	-	-	-	-	-
+1389719057.033246	Fwy0p54cZCKE34pDQd	CHO2B615ltF2PEJpkd	10.0.2.15	55127	192.150.187.43	80	HTTP	0	(empty)	text/plain	-	0.002178	F	F	3912	3912	0	0	F	-	-	-	-	-	-	-
+#close	2026-11-13-17-56-10

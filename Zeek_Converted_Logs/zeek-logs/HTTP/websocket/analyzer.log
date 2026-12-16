@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-11-13-17-56-16
+#fields	ts	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	failure_reason	failure_data
+#types	time	string	string	string	string	addr	port	addr	port	enum	string	string
+1501770877.654733	protocol	HTTP	C3232z1pEko7vlaRZ1	-	192.168.0.5	50798	54.148.114.85	80	tcp	not a http reply line	-
+#close	2026-11-13-17-56-16

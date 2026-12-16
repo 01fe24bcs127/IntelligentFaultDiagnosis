@@ -1,0 +1,6 @@
+Packet capture log
+Source: hw-type0.pcap
+
+000001  2009-09-29T16:58:53.032625+00:00  Frame length=618  Ethernet cc:00:0a:c4:00:00 → cc:01:0a:c4:00:00 IPv4 192.168.0.3 → 192.168.0.1 Len=604 UDP 68 → 67 Len=584 DHCP
+
+Total packets: 1

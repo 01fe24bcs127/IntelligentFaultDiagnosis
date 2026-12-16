@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	reporter
+#open	2026-11-13-17-56-13
+#fields	ts	level	message	location
+#types	time	enum	string	string
+1794592573.769622	Reporter::WARNING	Warning while compiling pcap filter 'ip or not ip': NFLOG link-layer type filtering not implemented	/opt/zeek/share/zeek/base/frameworks/packet-filter/main.zeek, line 324
+#close	2026-11-13-17-56-13

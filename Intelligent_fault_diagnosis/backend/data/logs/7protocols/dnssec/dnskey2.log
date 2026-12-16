@@ -1,0 +1,7 @@
+Packet capture log
+Source: dnskey2.pcap
+
+000001  2013-01-30T17:08:00.761790+00:00  Frame length=81  Ethernet 00:25:90:91:88:32 → 00:00:0c:9f:f2:5e IPv4 192.168.6.10 → 192.168.129.36 Len=67 UDP 53209 → 53 Len=47 DNS
+000002  2013-01-30T17:08:00.836928+00:00  Frame length=973  Ethernet 00:26:98:1d:03:41 → 00:25:90:91:88:32 IPv4 192.168.129.36 → 192.168.6.10 Len=959 UDP 53 → 53209 Len=939 DNS
+
+Total packets: 2

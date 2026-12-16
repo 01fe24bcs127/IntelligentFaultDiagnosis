@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	http
+#open	2026-11-13-17-56-12
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	trans_depth	method	host	uri	referrer	version	user_agent	origin	request_body_len	response_body_len	status_code	status_msg	info_code	info_msg	tags	username	password	proxied	orig_fuids	orig_filenames	orig_mime_types	resp_fuids	resp_filenames	resp_mime_types
+#types	time	string	addr	port	addr	port	count	string	string	string	string	string	string	string	count	count	count	string	count	string	set[enum]	string	string	set[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]
+1567010592.624834	CzSZRq4QKFwNJ6RX58	127.0.0.1	37526	127.0.0.1	80	1	POST	127.0.0.1	/hello	http://127.0.0.1/	1.0	Mozilla/5.0 (X11; Fedora; Linux x86_64; rv:68.0) Gecko/20100101 Firefox/68.0	-	61484	60321	200	OK	-	-	(empty)	-	-	-	F6Wccy4VW7afh7aEU3	-	text/plain	F2njpy2T3kwAo53qTi	-	text/html
+1567010639.143800	Cr3Gsl3PXmVYWU0zl6	127.0.0.1	60644	127.0.0.1	5000	1	POST	127.0.0.1:5000	/hello	http://127.0.0.1:5000/	1.0	Mozilla/5.0 (X11; Fedora; Linux x86_64; rv:68.0) Gecko/20100101 Firefox/68.0	-	61484	60321	200	OK	-	-	(empty)	-	-	-	FDmLkO1HJAmBca20uk	-	text/plain	FunLjP2BYCOOm84j74	-	text/html
+#close	2026-11-13-17-56-12

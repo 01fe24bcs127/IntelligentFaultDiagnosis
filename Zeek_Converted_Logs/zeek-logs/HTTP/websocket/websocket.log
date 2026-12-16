@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	websocket
+#open	2026-11-13-17-56-16
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	host	uri	user_agent	subprotocol	client_protocols	server_extensions	client_extensions
+#types	time	string	addr	port	addr	port	string	string	string	string	vector[string]	vector[string]	vector[string]
+1501770877.532634	C3232z1pEko7vlaRZ1	192.168.0.5	50798	54.148.114.85	80	sandbox.kaazing.net	/echo?.kl=Y	Mozilla/5.0 (Macintosh; Intel Mac OS X 10.12; rv:54.0) Gecko/20100101 Firefox/54.0	x-kaazing-handshake	x-kaazing-handshake	-	permessage-deflate
+#close	2026-11-13-17-56-16

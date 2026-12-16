@@ -1,0 +1,9 @@
+Packet capture log
+Source: sshfp-trunc.pcap
+
+000001  2020-11-06T17:57:02.365751+00:00  Frame length=86  Ethernet 14:7b:ac:2d:c1:60 → b0:33:a6:63:22:dd VLAN 34 IPv4 128.3.121.180 → 192.188.22.52 Len=68 UDP 54109 → 53 Len=48 DNS
+000002  2020-11-06T17:57:02.365951+00:00  Frame length=573  Ethernet b0:33:a6:63:25:83 → 14:7b:ac:34:6d:f8 VLAN 47 IPv4 192.188.22.52 → 128.3.121.180 Len=555 UDP 53 → 54109 Len=535 DNS
+000003  2020-11-06T18:00:03.368939+00:00  Frame length=95  Ethernet 14:7b:ac:2d:c1:60 → b0:33:a6:63:22:dd VLAN 34 IPv4 128.3.121.180 → 192.188.22.52 Len=77 UDP 54109 → 53 Len=57 DNS
+000004  2020-11-06T18:00:03.369164+00:00  Frame length=796  Ethernet b0:33:a6:63:25:83 → 14:7b:ac:34:6d:f8 VLAN 47 IPv4 192.188.22.52 → 128.3.121.180 Len=778 UDP 53 → 54109 Len=758 DNS
+
+Total packets: 4

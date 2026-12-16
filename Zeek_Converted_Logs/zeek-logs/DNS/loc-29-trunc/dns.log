@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-13-17-56-03
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1604880122.851655	COZMrF4Slp6oRluPsb	79.141.82.250	57483	192.188.22.52	53	udp	33295	0.000195	sunn-pt1.es.net	1	C_INTERNET	255	*	0	NOERROR	T	F	F	F	0	LOC:  18 21 19,RRSIG 29 es.net	600.000000,600.000000	F
+#close	2026-11-13-17-56-03
