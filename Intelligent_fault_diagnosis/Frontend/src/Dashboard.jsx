@@ -52,6 +52,12 @@ function Dashboard() {
 
   const [uploadedFiles, setUploadedFiles] = useState([]);
   const [recentFaults, setRecentFaults] = useState([]);
+  const [severitySummary, setSeveritySummary] = useState({
+    highestSeverity: "Normal",
+    totalActive: 0,
+    counts: { critical: 0, medium: 0, low: 0 },
+    descriptions: {
+      critical: "No critical or high-severity faults active.",
   const [allFaults, setAllFaults] = useState([]);
   const [severitySummary, setSeveritySummary] = useState({
     highestSeverity: "Normal",
@@ -290,6 +296,7 @@ function Dashboard() {
         <div className="brand">▦ Network Fault Diagnosis</div>
 
         <div className="top-actions">
+          <span className="notification">
           <span
             className="notification"
             style={{ cursor: "pointer" }}
@@ -437,11 +444,16 @@ function Dashboard() {
                   <div className="severity-box critical-box">
                     <div className="severity-box-header">
                       <strong>✖ Critical</strong>
+                      <span>{severitySummary.counts.critical} Active</span>
                       <span>{severitySummary.counts.critical || 0} Active</span>
                     </div>
                     <p>{severitySummary.descriptions.critical}</p>
                   </div>
 
+                  <div className="severity-box medium-box">
+                    <div className="severity-box-header">
+                      <strong>▲ Medium</strong>
+                      <span>{severitySummary.counts.medium} Active</span>
                   <div className="severity-box critical-box">
                     <div className="severity-box-header">
                       <strong>▲ High</strong>
@@ -461,6 +473,7 @@ function Dashboard() {
                   <div className="severity-box low-box">
                     <div className="severity-box-header">
                       <strong>● Low</strong>
+                      <span>{severitySummary.counts.low} Active</span>
                       <span>{severitySummary.counts.low || 0} Active</span>
                     </div>
                     <p>{severitySummary.descriptions.low}</p>
