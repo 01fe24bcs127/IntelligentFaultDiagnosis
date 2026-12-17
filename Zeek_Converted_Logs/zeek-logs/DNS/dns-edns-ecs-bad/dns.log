@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-13-17-55-59
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1607454771.646333	CrGhvJZVfy47tUnGk	2001:470:1f11:81f:d138:5f55:6d4:1fe2	51850	2607:f740:b::f93	53	udp	3903	-	-	-	-	-	-	0	NOERROR	F	F	F	F	0	-	-	F
+1607454772.046333	CrGhvJZVfy47tUnGk	2001:470:1f11:81f:d138:5f55:6d4:1fe2	51850	2607:f740:b::f93	53	udp	3903	-	-	-	-	-	-	0	NOERROR	F	F	F	F	0	-	-	F
+1607454772.246333	CrGhvJZVfy47tUnGk	2001:470:1f11:81f:d138:5f55:6d4:1fe2	51850	2607:f740:b::f93	53	udp	3903	-	-	-	-	-	-	0	NOERROR	F	F	F	F	0	-	-	F
+#close	2026-11-13-17-55-59

@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-13-17-55-59
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1463559982.617313	CTaAsq2PJDmp1I5q17	74.125.47.13	57157	192.168.90.10	53	udp	42561	-	ns1.weberdns.de	1	C_INTERNET	1	A	-	-	F	F	F	F	0	-	-	F
+1463559987.623947	Cdoh2C1xqgXRBHDnXf	74.125.73.76	55744	192.168.90.10	53	udp	48184	-	ns1.weberdns.de	1	C_INTERNET	1	A	-	-	F	F	F	F	0	-	-	F
+1558968010.233766	C9cfMO2Vd8BDlPdrx7	2a00:1450:4013:c03::10a	46433	2001:470:765b::a25:53	53	udp	59844	-	pa.weberlab.de	1	C_INTERNET	28	AAAA	-	-	F	F	F	F	1	-	-	F
+1558968018.074594	Cb8fXsGNGCKLuVpy	2a00:1450:4013:c06::105	63369	2001:470:765b::a25:53	53	udp	2610	-	fg2.weberlab.de	1	C_INTERNET	1	A	-	-	F	F	F	F	1	-	-	F
+1558968021.013672	CrJY9U0d2IK9xUPck	2a00:1450:400c:c00::106	54430	2001:470:765b::a25:53	53	udp	42040	-	fg2.weberlab.de	1	C_INTERNET	28	AAAA	-	-	F	F	F	F	1	-	-	F
+#close	2026-11-13-17-56-00

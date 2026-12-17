@@ -1,0 +1,32 @@
+{
+  "name": "wired-network-fault-diagnosis-backend",
+  "version": "1.0.0",
+  "description": "Intelligent Fault Diagnosis in Wired Networks - Engine E1 Protocol Data Management Engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/ingestAllLogs.js",
+    "ingest": "node scripts/ingestAllLogs.js",
+    "test": "node tests/database.test.js",
+    "check-db": "node scripts/verifyConnection.js"
+  },
+  "keywords": [
+    "network-monitoring",
+    "fault-diagnosis",
+    "mongodb",
+    "compass",
+    "snmp",
+    "dns",
+    "http",
+    "dhcp"
+  ],
+  "author": "Hilori Shah & Team 4",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	http
+#open	2026-11-13-17-56-16
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	trans_depth	method	host	uri	referrer	version	user_agent	origin	request_body_len	response_body_len	status_code	status_msg	info_code	info_msg	tags	username	password	proxied	orig_fuids	orig_filenames	orig_mime_types	resp_fuids	resp_filenames	resp_mime_types
+#types	time	string	addr	port	addr	port	count	string	string	string	string	string	string	string	count	count	count	string	count	string	set[enum]	string	string	set[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]
+1300991864.120384	CcFy2i4nop7HzDnvo6	10.0.0.118	51534	75.98.70.31	80	1	GET	140cc.v.fwmrm.net	/ad/l/1?last=0&ct=0&metr=127&s=b019&t=1300988780203466&adid=364838&reid=180527&arid=2&auid=&cn=defaultImpression&et=i&_cc=364838,180525,,12028.12150.,1300988780,1&tpos=1260&iw=&uxnw=&uxss=&uxct=&init=1&cr=http://trk.vindicosuite.com/Tracking/V3/Instream/Impression/?0|487|44141|32366|6024|14430|HEADER|10|2361|14|BBEEND|&internalRedirect=true&cb=1342910204	-	1.1	Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US; rv:1.9.2.15) Gecko/20110303 Firefox/3.6.15	-	0	0	302	Found	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1300991887.122803	CcFy2i4nop7HzDnvo6	10.0.0.118	51534	75.98.70.31	80	2	GET	140cc.v.fwmrm.net	/ad/l/1?metr=127&ct=8&et=i&cn=thirdQuartile&s=b019&t=1300988780203466&adid=364838&reid=180527&arid=2&iw=&uxnw=&uxss=&uxct=	-	1.1	Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US; rv:1.9.2.15) Gecko/20110303 Firefox/3.6.15	-	0	0	200	OK	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1300991894.031830	CcFy2i4nop7HzDnvo6	10.0.0.118	51534	75.98.70.31	80	3	GET	140cc.v.fwmrm.net	/ad/l/1?last=0&ct=0&metr=127&s=b019&t=1300988780203466&adid=365730&reid=176934&arid=1&auid=&cn=defaultImpression&et=i&_cc=365730,176933,,12028.12150.,1300988780,1&tpos=1260&iw=&uxnw=&uxss=&uxct=&init=1&cr=http://trk.vindicosuite.com/Tracking/V3/Instream/Impression/?0|487|43978|32437|5963|14430|HEADER|10|1765|14|BBEEND|&internalRedirect=true&cb=	-	1.1	Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US; rv:1.9.2.15) Gecko/20110303 Firefox/3.6.15	-	0	0	302	Found	-	-	(empty)	-	-	-	-	-	-	-	-	-
+#close	2026-11-13-17-56-16

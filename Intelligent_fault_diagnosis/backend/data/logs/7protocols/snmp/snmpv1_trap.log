@@ -1,0 +1,6 @@
+Packet capture log
+Source: snmpv1_trap.pcap
+
+000001  2008-11-26T20:05:36.930566+00:00  Frame length=103  Ethernet 01:02:03:04:05:06 → 06:05:04:03:02:01 IPv4 127.0.0.1 → 127.0.0.1 Len=89 UDP 57150 → 162 Len=69 SNMP
+
+Total packets: 1

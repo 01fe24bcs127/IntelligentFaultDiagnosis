@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-11-13-17-55-59
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1607454771.646333	CrGhvJZVfy47tUnGk	2001:470:1f11:81f:d138:5f55:6d4:1fe2	51850	2607:f740:b::f93	53	DNS_zero_rdlength	-	F	zeek	DNS
+1607454773.046333	-	-	-	-	-	truncated_IP_len	-	F	zeek	IP
+#close	2026-11-13-17-55-59

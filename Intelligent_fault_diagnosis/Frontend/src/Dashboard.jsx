@@ -58,6 +58,14 @@ function Dashboard() {
     counts: { critical: 0, medium: 0, low: 0 },
     descriptions: {
       critical: "No critical or high-severity faults active.",
+  const [allFaults, setAllFaults] = useState([]);
+  const [severitySummary, setSeveritySummary] = useState({
+    highestSeverity: "Normal",
+    totalActive: 0,
+    counts: { critical: 0, high: 0, medium: 0, low: 0 },
+    descriptions: {
+      critical: "No critical faults active.",
+      high: "No high-severity faults active.",
       medium: "No medium-severity faults active.",
       low: "No low-severity faults active.",
     },
@@ -88,6 +96,7 @@ function Dashboard() {
 
       setUploadedFiles(files);
       setRecentFaults(json.data.recentFaults || []);
+      setAllFaults(json.data.allFaults || json.data.recentFaults || []);
       if (json.data.severitySummary) {
         setSeveritySummary(json.data.severitySummary);
       }
@@ -288,6 +297,12 @@ function Dashboard() {
 
         <div className="top-actions">
           <span className="notification">
+          <span
+            className="notification"
+            style={{ cursor: "pointer" }}
+            onClick={() => setActiveMenu("Alerts")}
+            title="View Alerts"
+          >
             ♧ <span className="notification-count">{severitySummary.totalActive}</span>
           </span>
           <span className="admin">♙ Admin ▾</span>
@@ -430,6 +445,7 @@ function Dashboard() {
                     <div className="severity-box-header">
                       <strong>✖ Critical</strong>
                       <span>{severitySummary.counts.critical} Active</span>
+                      <span>{severitySummary.counts.critical || 0} Active</span>
                     </div>
                     <p>{severitySummary.descriptions.critical}</p>
                   </div>
@@ -438,6 +454,18 @@ function Dashboard() {
                     <div className="severity-box-header">
                       <strong>▲ Medium</strong>
                       <span>{severitySummary.counts.medium} Active</span>
+                  <div className="severity-box critical-box">
+                    <div className="severity-box-header">
+                      <strong>▲ High</strong>
+                      <span>{severitySummary.counts.high || 0} Active</span>
+                    </div>
+                    <p>{severitySummary.descriptions.high || "No high-severity faults active."}</p>
+                  </div>
+
+                  <div className="severity-box medium-box">
+                    <div className="severity-box-header">
+                      <strong>▲ Medium</strong>
+                      <span>{severitySummary.counts.medium || 0} Active</span>
                     </div>
                     <p>{severitySummary.descriptions.medium}</p>
                   </div>
@@ -446,6 +474,7 @@ function Dashboard() {
                     <div className="severity-box-header">
                       <strong>● Low</strong>
                       <span>{severitySummary.counts.low} Active</span>
+                      <span>{severitySummary.counts.low || 0} Active</span>
                     </div>
                     <p>{severitySummary.descriptions.low}</p>
                   </div>
@@ -506,6 +535,145 @@ function Dashboard() {
                     </tbody>
                   </table>
                 </div>
+              </section>
+            </>
+          ) : activeMenu === "Faults" ? (
+            <section className="diagnosis-panel panel">
+              <h3>Detected Faults ({allFaults.length})</h3>
+
+              {allFaults.length > 0 ? (
+                allFaults.map((fault, index) => {
+                  const meta = getSeverityMeta(fault.severity);
+                  return (
+                    <div
+                      key={fault.diagnosis_id || `${fault.fault_name}-${index}`}
+                      className={`fault-card ${meta.cardClass}`}
+                    >
+                      <div className="fault-heading">
+                        <span className="fault-symbol">{meta.symbol}</span>
+                        <div>
+                          <small>Fault {index + 1}</small>
+                          <strong>{fault.fault_name}</strong>
+                        </div>
+                      </div>
+
+                      <p>
+                        Severity:{" "}
+                        <span className={`severity-badge ${meta.badgeClass}`}>
+                          {meta.badgeLabel}
+                        </span>
+                      </p>
+                      <p>Affected Protocol: {fault.protocol_name}</p>
+                      <p>Diagnostic Reason: {fault.description}</p>
+                      {fault.remediation && (
+                        <p>Remediation: {fault.remediation}</p>
+                      )}
+                    </div>
+                  );
+                })
+              ) : (
+                <div className="fault-card low-fault">
+                  <div className="fault-heading">
+                    <span className="fault-symbol">●</span>
+                    <div>
+                      <small>Status</small>
+                      <strong>No Active Faults Detected</strong>
+                    </div>
+                  </div>
+                  <p>Upload a network .log file on the Dashboard tab to detect protocol faults.</p>
+                </div>
+              )}
+            </section>
+          ) : activeMenu === "Alerts" ? (
+            <>
+              <section className="severity-panel panel" style={{ marginBottom: "14px" }}>
+                <div className="severity-title">
+                  <h3>Active Alerts Summary</h3>
+                  <span className="critical-label">
+                    {severitySummary.highestSeverity}
+                  </span>
+                </div>
+
+                <div className="severity-box critical-box">
+                  <div className="severity-box-header">
+                    <strong>✖ Critical</strong>
+                    <span>{severitySummary.counts.critical || 0} Active</span>
+                  </div>
+                  <p>{severitySummary.descriptions.critical}</p>
+                </div>
+
+                <div className="severity-box critical-box">
+                  <div className="severity-box-header">
+                    <strong>▲ High</strong>
+                    <span>{severitySummary.counts.high || 0} Active</span>
+                  </div>
+                  <p>{severitySummary.descriptions.high || "No high-severity faults active."}</p>
+                </div>
+
+                <div className="severity-box medium-box">
+                  <div className="severity-box-header">
+                    <strong>▲ Medium</strong>
+                    <span>{severitySummary.counts.medium || 0} Active</span>
+                  </div>
+                  <p>{severitySummary.descriptions.medium}</p>
+                </div>
+
+                <div className="severity-box low-box">
+                  <div className="severity-box-header">
+                    <strong>● Low</strong>
+                    <span>{severitySummary.counts.low || 0} Active</span>
+                  </div>
+                  <p>{severitySummary.descriptions.low}</p>
+                </div>
+              </section>
+
+              <section className="diagnosis-panel panel">
+                <h3>Alert Feed ({allFaults.length})</h3>
+
+                {allFaults.length > 0 ? (
+                  allFaults.map((alertItem, index) => {
+                    const meta = getSeverityMeta(alertItem.severity);
+                    return (
+                      <div
+                        key={alertItem.diagnosis_id || `${alertItem.fault_name}-${index}`}
+                        className={`fault-card ${meta.cardClass}`}
+                      >
+                        <div className="fault-heading">
+                          <span className="fault-symbol">{meta.symbol}</span>
+                          <div>
+                            <small>
+                              ALERT [{meta.badgeLabel.toUpperCase()}] • {alertItem.protocol_name}
+                            </small>
+                            <strong>{alertItem.fault_name}</strong>
+                          </div>
+                        </div>
+
+                        <p>
+                          Severity:{" "}
+                          <span className={`severity-badge ${meta.badgeClass}`}>
+                            {meta.badgeLabel}
+                          </span>
+                        </p>
+                        <p>Time: {formatDisplayTime(alertItem.diagnosis_time)}</p>
+                        <p>Details: {alertItem.description}</p>
+                        {alertItem.remediation && (
+                          <p>Recommended Action: {alertItem.remediation}</p>
+                        )}
+                      </div>
+                    );
+                  })
+                ) : (
+                  <div className="fault-card low-fault">
+                    <div className="fault-heading">
+                      <span className="fault-symbol">●</span>
+                      <div>
+                        <small>Status</small>
+                        <strong>No Active Alerts</strong>
+                      </div>
+                    </div>
+                    <p>Upload a network .log file on the Dashboard tab to generate protocol alerts.</p>
+                  </div>
+                )}
               </section>
             </>
           ) : (

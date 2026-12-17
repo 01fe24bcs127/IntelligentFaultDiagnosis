@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	snmp
+#open	2026-11-13-17-56-19
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	duration	version	community	get_requests	get_bulk_requests	get_responses	set_requests	display_string	up_since
+#types	time	string	addr	port	addr	port	interval	string	string	count	count	count	count	string	time
+1227729888.245024	CtsPAl3DTHMd1jQQj7	127.0.0.1	28456	127.0.0.1	161	0.000218	2c	(empty)	0	1	1	0	-	-
+#close	2026-11-13-17-56-19

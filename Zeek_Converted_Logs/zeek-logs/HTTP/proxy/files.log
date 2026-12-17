@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	files
+#open	2026-11-13-17-56-15
+#fields	ts	fuid	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	source	depth	analyzers	mime_type	filename	duration	local_orig	is_orig	seen_bytes	total_bytes	missing_bytes	overflow_bytes	timedout	parent_fuid	md5	sha1	sha256	extracted	extracted_cutoff	extracted_size
+#types	time	string	string	addr	port	addr	port	string	count	set[string]	string	string	interval	bool	bool	count	count	count	count	bool	string	string	string	string	string	bool	count
+1389654450.449603	FtODQ5sG0EmD7nErj	CXJiiwXwGZR7hxpDk	192.168.56.1	52679	192.168.56.101	80	HTTP	0	(empty)	text/html	-	0.071685	T	F	15961	15961	0	0	F	-	-	-	-	-	-	-
+#close	2026-11-13-17-56-15

@@ -1,0 +1,13 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	snmp
+#open	2026-11-13-17-56-20
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	duration	version	community	get_requests	get_bulk_requests	get_responses	set_requests	display_string	up_since
+#types	time	string	addr	port	addr	port	interval	string	string	count	count	count	count	string	time
+1222366202.254148	CHsHp64GOWszNIacSl	10.144.246.184	54059	10.144.246.161	161	0.001577	2c	[R0_C@cti!]	1	0	1	0	-	-
+1222366202.225001	CBPXEn3qyUAc8lJ365	10.144.246.184	40807	10.144.246.161	161	0.001649	2c	[R0_C@cti!]	1	0	1	0	-	-
+1222366202.193736	ChDndlyvdYbovqggc	10.144.246.184	43824	10.144.246.161	161	0.001501	2c	[R0_C@cti!]	1	0	1	0	-	1221599145.195237
+1222366202.157680	COoCvn2TONLPgYe3g9	10.144.246.184	33938	10.144.246.161	161	0.001454	2c	[R0_C@cti!]	1	0	1	0	-	-
+#close	2026-11-13-17-56-20
