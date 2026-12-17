@@ -1,4 +1,4 @@
-﻿const BaseRepository = require('./BaseRepository');
+const BaseRepository = require('./BaseRepository');
 const { FaultDiagnosis, FaultRule, DiagnosisEvidence, getNextSequence } = require('../models');
 
 class DiagnosisRepository extends BaseRepository {
