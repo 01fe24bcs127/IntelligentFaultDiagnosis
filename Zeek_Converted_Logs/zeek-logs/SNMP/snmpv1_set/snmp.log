@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	snmp
+#open	2026-11-13-17-56-18
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	duration	version	community	get_requests	get_bulk_requests	get_responses	set_requests	display_string	up_since
+#types	time	string	addr	port	addr	port	interval	string	string	count	count	count	count	string	time
+1227729889.315893	CwjY5A1krkvqvj6r6a	127.0.0.1	63034	127.0.0.1	161	0.000219	1	(empty)	0	0	1	1	-	-
+#close	2026-11-13-17-56-18

@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-11-13-17-56-12
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	ip_proto
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	count
+1567010592.624680	CzSZRq4QKFwNJ6RX58	127.0.0.1	37526	127.0.0.1	80	tcp	http	0.008395	61907	60478	SF	T	T	0	ShADadfF	10	62435	9	60954	-	6
+1567010639.143657	Cr3Gsl3PXmVYWU0zl6	127.0.0.1	60644	127.0.0.1	5000	tcp	http	0.015853	61917	60478	SF	T	T	0	ShADadfF	10	62445	9	60954	-	6
+#close	2026-11-13-17-56-12

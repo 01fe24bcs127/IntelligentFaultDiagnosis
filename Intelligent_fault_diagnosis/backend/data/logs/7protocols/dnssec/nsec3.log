@@ -1,0 +1,7 @@
+Packet capture log
+Source: nsec3.pcap
+
+000001  2018-09-21T20:06:25.602565+00:00  Frame length=87  Ethernet 8c:85:90:79:4f:e6 → d8:50:e6:44:9b:d8 IPv4 192.168.1.102 → 192.168.1.1 Len=73 UDP 49324 → 53 Len=53 DNS
+000002  2018-09-21T20:06:26.807832+00:00  Frame length=1240  Ethernet d8:50:e6:44:9b:d8 → 8c:85:90:79:4f:e6 IPv4 192.168.1.1 → 192.168.1.102 Len=1226 UDP 53 → 49324 Len=1206 DNS
+
+Total packets: 2

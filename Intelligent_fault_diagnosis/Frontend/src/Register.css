@@ -1,0 +1,142 @@
+.register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e5eefb;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 460px;
+  background: white;
+  padding: 35px 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(30, 64, 120, 0.12);
+}
+
+.register-badge {
+  display: inline-block;
+  background: #eaf2ff;
+  color: #2563eb;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.register-card h1 {
+  color: #172554;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.register-subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.register-input-group {
+  margin-bottom: 18px;
+}
+
+.register-input-group label {
+  display: block;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-input-group input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d6deeb;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+  color: #1e293b;
+}
+
+.register-input-group input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.register-input-group input::placeholder {
+  color: #94a3b8;
+}
+
+.register-password-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.register-password-box input {
+  padding-right: 65px;
+}
+
+.register-eye-button {
+  position: absolute;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.register-eye-button:hover {
+  color: #2563eb;
+}
+
+.register-submit-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 5px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.register-submit-button:hover {
+  background: #1d4ed8;
+}
+
+.register-login-text {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 22px;
+}
+
+.register-login-text button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.register-login-text button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 28px 22px;
+  }
+}

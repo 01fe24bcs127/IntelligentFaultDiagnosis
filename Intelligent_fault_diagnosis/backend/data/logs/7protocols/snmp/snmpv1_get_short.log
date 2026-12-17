@@ -1,0 +1,7 @@
+Packet capture log
+Source: snmpv1_get_short.pcap
+
+000001  2006-03-06T06:06:55.715949+00:00  Frame length=120  Ethernet 00:0d:56:33:d4:08 → 00:0b:db:93:16:64 IPv4 203.143.168.235 → 129.94.135.39 Len=106 UDP 1026 → 161 Len=86 SNMP
+000002  2006-03-06T06:06:55.717539+00:00  Frame length=123  Ethernet 00:0b:db:93:16:64 → 00:0d:56:33:d4:08 IPv4 129.94.135.39 → 203.143.168.235 Len=109 UDP 161 → 1026 Len=89 SNMP
+
+Total packets: 2

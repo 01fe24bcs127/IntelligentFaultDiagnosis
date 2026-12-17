@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-11-13-17-56-15
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1501217955.063524	C0qR9L1ZvJVju4sGL3	192.168.0.9	57322	192.150.187.12	80	illegal_%_at_end_of_URI	-	F	zeek	HTTP
+1501217957.423701	CoBjPo3Ssj0NKkKEEf	192.168.0.9	57323	192.150.187.12	80	partial_escape_at_end_of_URI	-	F	zeek	HTTP
+#close	2026-11-13-17-56-15

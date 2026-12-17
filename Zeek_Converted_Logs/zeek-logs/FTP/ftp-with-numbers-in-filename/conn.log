@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	conn
+#open	2026-11-13-17-56-08
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	service	duration	orig_bytes	resp_bytes	conn_state	local_orig	local_resp	missed_bytes	history	orig_pkts	orig_ip_bytes	resp_pkts	resp_ip_bytes	tunnel_parents	ip_proto
+#types	time	string	addr	port	addr	port	enum	string	interval	count	count	string	bool	bool	count	string	count	count	count	count	set[string]	count
+1457455890.714989	CWsjfv2jJowXiqk9j9	192.168.21.95	54092	164.107.123.6	47035	tcp	ftp-data	0.103091	0	127	SF	T	F	0	ShAdfFa	5	272	4	339	-	6
+1457455891.828070	CAKnZy3u5eRG1RHEze	192.168.21.95	54093	164.107.123.6	47079	tcp	ftp-data	0.092919	0	134	SF	T	F	0	ShAdfFa	5	272	4	346	-	6
+1457455894.427362	CKTiPoAD8KTbSF6X1	192.168.21.95	54094	164.107.123.6	47059	tcp	ftp-data	1.255640	0	530096	SF	T	F	0	ShAdfFa	187	9736	369	549288	-	6
+1457455900.443127	CPIDtIKTjagH9Svz1	192.168.21.95	54095	164.107.123.6	47045	tcp	ftp-data	0.544144	0	154427	SF	T	F	0	ShAdfFa	58	3028	109	160099	-	6
+1457455890.667768	CAXoLC191YTm0aV6o7	192.168.21.95	54089	164.107.123.6	21	tcp	ftp	10.362150	223	649	OTH	T	F	0	DadA	30	1423	27	1729	-	6
+#close	2026-11-13-17-56-08

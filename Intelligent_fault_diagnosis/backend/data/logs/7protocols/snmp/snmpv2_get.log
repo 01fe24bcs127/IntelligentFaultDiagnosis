@@ -1,0 +1,7 @@
+Packet capture log
+Source: snmpv2_get.pcap
+
+000001  2009-11-17T18:21:12.450230+00:00  Frame length=87  Ethernet 00:16:cb:8c:ea:27 → 00:19:b9:f7:4b:02 IPv4 10.10.1.159 → 10.10.3.109 Len=73 UDP 51217 → 161 Len=53 SNMP
+000002  2009-11-17T18:21:12.450846+00:00  Frame length=90  Ethernet 00:19:b9:f7:4b:02 → 00:16:cb:8c:ea:27 IPv4 10.10.3.109 → 10.10.1.159 Len=76 UDP 161 → 51217 Len=56 SNMP
+
+Total packets: 2
